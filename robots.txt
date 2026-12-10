@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://puremoosetrowel.github.io/3utools-offline-installer-full-setup-without-internet/sitemap.xml
